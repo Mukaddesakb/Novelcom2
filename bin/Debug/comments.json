@@ -1,0 +1,32 @@
+[
+  {
+    "BookName": "uçurtma avcısı",
+    "Author": "khaled hoseini",
+    "Category": "Psikoloji",
+    "Text": "dramatik bir savaş romanı",
+    "Rating": 5,
+    "Username": "Guest",
+    "IsFavorite": false,
+    "Date": "2026-01-03T15:38:56.7235129+03:00"
+  },
+  {
+    "BookName": "uçurtma avcısı",
+    "Author": "khaled hosein,",
+    "Category": "Roman",
+    "Text": "savaşı anlatan dramatik bir roman",
+    "Rating": 5,
+    "Username": "Guest",
+    "IsFavorite": false,
+    "Date": "2026-01-03T15:48:10.7479892+03:00"
+  },
+  {
+    "BookName": "uçurtma avcısı",
+    "Author": "khaled hosseini",
+    "Category": "Roman",
+    "Text": "savaşı anlatan dramatik bir roman",
+    "Rating": 5,
+    "Username": "Guest",
+    "IsFavorite": false,
+    "Date": "2026-01-03T16:04:57.0370426+03:00"
+  }
+]

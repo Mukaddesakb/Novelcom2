@@ -1,0 +1,21 @@
+{
+  "Users": [
+    {
+      "Username": "MUKADDES",
+      "Password": "6565"
+    }
+  ],
+  "Books": [
+    {
+      "Name": "Yeni Kitap",
+      "Author": "Yazar",
+      "Category": "Roman",
+      "AddedBy": "MUKADDES",
+      "IsFavorite": false,
+      "IsRead": false,
+      "IsToRead": false,
+      "Comments": [],
+      "AverageRating": 0.0
+    }
+  ]
+}

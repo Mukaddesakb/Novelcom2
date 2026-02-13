@@ -1,0 +1,58 @@
+﻿<dx:ThemedWindow x:Class="NovelCom2.Views.DashboardWindow"
+                 xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                 xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                 xmlns:dx="http://schemas.devexpress.com/winfx/2008/xaml/core"
+                 Title="NovelCom - Ana Menü"
+                 Height="500"
+                 Width="800"
+                 WindowStartupLocation="CenterScreen">
+
+    <Grid Background="#F4F6FB">
+        <StackPanel VerticalAlignment="Center"
+                    HorizontalAlignment="Center"
+                    Width="500">
+
+            <TextBlock Text="NovelCom"
+                       FontSize="32"
+                       FontWeight="Bold"
+                       HorizontalAlignment="Center"
+                       Margin="0,0,0,5"/>
+
+            <TextBlock Text="Kitap yorumlarını keşfet, paylaş ve favorile"
+                       FontSize="14"
+                       Foreground="Gray"
+                       HorizontalAlignment="Center"
+                       Margin="0,0,0,25"/>
+
+            <dx:SimpleButton Content="📘 Kitap Yorumları"
+                             Height="55"
+                             FontSize="16"
+                             CornerRadius="12"
+                             Margin="0,0,0,10"
+                             Click="Comments_Click"/>
+
+            <dx:SimpleButton Content="✍️ Kitap Yorumu Yap"
+                             Height="55"
+                             FontSize="16"
+                             CornerRadius="12"
+                             Margin="0,0,0,10"
+                             Click="AddComment_Click"/>
+
+            <dx:SimpleButton Content="⭐ Favorilerim"
+                             Height="55"
+                             FontSize="16"
+                             CornerRadius="12"
+                             Margin="0,0,0,20"
+                             Click="Favorites_Click"/>
+
+            <dx:SimpleButton Content="🚪 Çıkış Yap"
+                             Height="45"
+                             FontSize="14"
+                             Background="#FFE5E5"
+                             Foreground="DarkRed"
+                             CornerRadius="10"
+                             Click="Logout_Click"/>
+
+        </StackPanel>
+    </Grid>
+</dx:ThemedWindow>

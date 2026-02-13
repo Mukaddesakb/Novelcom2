@@ -1,0 +1,73 @@
+﻿<dx:ThemedWindow x:Class="NovelCom2.Views.RegisterWindow"
+                 xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                 xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                 xmlns:dx="http://schemas.devexpress.com/winfx/2008/xaml/core"
+                 xmlns:dxe="http://schemas.devexpress.com/winfx/2008/xaml/editors"
+                 Title="NovelCom - Kayıt Ol"
+                 Height="460"
+                 Width="720"
+                 WindowStartupLocation="CenterScreen">
+
+    <Grid Background="#F4F6FB">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="13*"/>
+            <ColumnDefinition Width="11*"/>
+        </Grid.ColumnDefinitions>
+        <Border Width="440"
+                Padding="25"
+                CornerRadius="16"
+                Background="White"
+                VerticalAlignment="Center"
+                HorizontalAlignment="Left" Height="444" Grid.ColumnSpan="2" Margin="140,0,0,0">
+
+            <StackPanel>
+
+                <TextBlock Text="NovelCom"
+                           FontSize="30"
+                           FontWeight="Bold"
+                           HorizontalAlignment="Center"
+                           Margin="0,0,0,5"/>
+
+                <TextBlock Text="Yeni hesap oluştur"
+                           Foreground="Gray"
+                           HorizontalAlignment="Center"
+                           Margin="0,0,0,25"/>
+
+                <TextBlock Text="Kullanıcı Adı"/>
+
+                <dxe:TextEdit x:Name="txtUsername"
+                              Height="36"
+                              Margin="0,5,0,15"
+                              NullText="Kullanıcı adınızı girin"/>
+
+                <TextBlock Text="Şifre"/>
+
+                <dxe:PasswordBoxEdit x:Name="txtPassword"
+                                     Height="36"
+                                     Margin="0,5,0,15"
+                                     NullText="Şifre oluşturun"/>
+
+                <TextBlock Text="Şifre (Tekrar)"/>
+
+                <dxe:PasswordBoxEdit x:Name="txtPasswordRepeat"
+                                     Height="36"
+                                     Margin="0,5,0,20"
+                                     NullText="Şifreyi tekrar girin"/>
+
+                <dx:SimpleButton Content="Kayıt Ol"
+                                 Height="42"
+                                 FontSize="15"
+                                 CornerRadius="10"
+                                 Click="Register_Click"/>
+
+                <dx:SimpleButton Content="Giriş Ekranına Dön"
+                                 Height="36"
+                                 Margin="0,15,0,0"
+                                 CornerRadius="10"
+                                 Background="#EDF2FF"
+                                 Click="BackToLogin_Click"/>
+
+            </StackPanel>
+        </Border>
+    </Grid>
+</dx:ThemedWindow>

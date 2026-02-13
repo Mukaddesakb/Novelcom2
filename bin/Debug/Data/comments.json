@@ -1,0 +1,92 @@
+[
+  {
+    "BookName": "Uçurtma avcısı",
+    "Author": "khaled hosseini",
+    "Category": "Roman",
+    "Text": "savaşı ve arkadaşlığı anlatan drmatik bir roman",
+    "Rating": 5,
+    "Username": "mukaddess",
+    "IsFavorite": false,
+    "Date": "2026-01-03T16:59:15.6148834+03:00"
+  },
+  {
+    "BookName": "Atomik alışkanlıklar",
+    "Author": "james clear",
+    "Category": "Kişisel Gelişim",
+    "Text": "kişisel alanda bilgi veriliyor",
+    "Rating": 4,
+    "Username": "mukaddess",
+    "IsFavorite": false,
+    "Date": "2026-01-03T17:00:29.2927429+03:00"
+  },
+  {
+    "BookName": "Notre damenin kamburu",
+    "Author": "victor hugo",
+    "Category": "Roman",
+    "Text": "bir kadını hayatındaki zorlukları kusursuzca dile getiriyor",
+    "Rating": 3,
+    "Username": "sahra",
+    "IsFavorite": false,
+    "Date": "2026-01-03T17:02:50.7341695+03:00"
+  },
+  {
+    "BookName": "böyle buyurdu zerduşt",
+    "Author": "frederick nietcz",
+    "Category": "Diğer",
+    "Text": "derin düşündüren bir kitap",
+    "Rating": 3,
+    "Username": "mukaddess",
+    "IsFavorite": false,
+    "Date": "2026-01-03T23:34:45.3293966+03:00"
+  },
+  {
+    "BookName": "oz büyücüsü",
+    "Author": "le frank baum",
+    "Category": "Roman",
+    "Text": "yüksek derecede fantastik ve sürükleyici bir roman okurlarını kesinlikle cezbedecek.",
+    "Rating": 5,
+    "Username": "nisoş",
+    "IsFavorite": false,
+    "Date": "2026-01-03T23:39:43.0196912+03:00"
+  },
+  {
+    "BookName": "uğultulu tepeler",
+    "Author": "Emiliy Bronte",
+    "Category": "Roman",
+    "Text": "okunması gereken bir kitap",
+    "Rating": 4,
+    "Username": "mukaddess",
+    "IsFavorite": false,
+    "Date": "2026-01-07T04:52:22.7909969+03:00"
+  },
+  {
+    "BookName": "hdygfyhhasd",
+    "Author": "sbjhfgasscja",
+    "Category": "Roman",
+    "Text": "sududusjg",
+    "Rating": 4,
+    "Username": "mukaddesss",
+    "IsFavorite": false,
+    "Date": "2026-01-08T22:29:33.4377333+03:00"
+  },
+  {
+    "BookName": "Gurur ve Önyargı",
+    "Author": "Jane Austen",
+    "Category": "Roman",
+    "Text": "Duyguyu çok iyi geçiriyor okura. Yazarın karakterleri çok iyi işlediğini düşünüyorum. En sevdiğim romanlardan biri ama\r\nfilmini çok fazla sevemedim, hikaye çok eksik. Filmde karakter seçimi çok iyi ama işleyişi güzel değildi, kitabını daha çok seversiniz bence.\r\n",
+    "Rating": 4,
+    "Username": "i-lovellie",
+    "IsFavorite": true,
+    "Date": "2026-01-28T00:04:40.1136871+03:00"
+  },
+  {
+    "BookName": "KARANTİNA",
+    "Author": "BEYZA ALKOÇ",
+    "Category": "Roman",
+    "Text": "Yani ergenlik yıllarının başında okunabilecek bi kitap. Onun dışında biraz cringe ama karantinada lisenin\r\nbaşlarında okumuştum o zaman çok severek okumuştum. Tekrar okuyacağım bi kitap değil.",
+    "Rating": 3,
+    "Username": "i-lovellie",
+    "IsFavorite": false,
+    "Date": "2026-01-28T00:14:27.0854363+03:00"
+  }
+]
